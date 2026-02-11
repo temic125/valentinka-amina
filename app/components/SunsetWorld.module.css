@@ -292,11 +292,30 @@
   position: relative;
   z-index: 20;
   text-align: center;
-  padding: 30px 20px;
-  margin-bottom: 40px;
+  padding: 30px 20px 60px;
+  margin-bottom: 0;
   opacity: 0;
   transform: translateY(20px);
   transition: all 1s ease 0.5s;
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #4a4a4a 0px, #4a4a4a 4px,
+      #5a5a5a 4px, #5a5a5a 8px,
+      #3a3a3a 8px, #3a3a3a 12px,
+      #505050 12px, #505050 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #454545 0px, #454545 4px,
+      #555555 4px, #555555 8px,
+      #3f3f3f 8px, #3f3f3f 12px,
+      #4a4a4a 12px, #4a4a4a 16px
+    );
+  background-size: 16px 16px;
+  image-rendering: pixelated;
+  width: 100%;
+  border-top: 3px solid #333;
 }
 
 .textVisible {
