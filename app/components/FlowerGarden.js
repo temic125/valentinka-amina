@@ -9,7 +9,7 @@ function FlowerGarden() {
   const flowers = useMemo(() => [
     '/rose.png', '/yellow_flower.png', '/purple_flower.png', '/blue_flower.png',
     '/rose.png', '/yellow_flower.png', '/purple_flower.png', '/blue_flower.png',
-    '/rose.png', '/yellow_flower.png', '/purple_flower.png', '/blue_flower.png'
+    '/rose.png', '/yellow_flower.png', '/purple_flower.png',
   ], [])
   const nameBlocks = useMemo(() => 'AMINA'.split(''), [])
 
